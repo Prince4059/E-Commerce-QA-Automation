@@ -1,0 +1,20 @@
+# Maven build output
+target/
+
+# IDE & editor files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS & log files
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated test outputs (keep folder structure via .gitkeep)
+reports/*.html
+screenshots/*.png
+test-output/

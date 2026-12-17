@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo E-Commerce Automation Suite" verbose="1">
+
+    <!-- Listener that creates the Extent HTML report and takes failure screenshots -->
+    <listeners>
+        <listener class-name="com.saucedemo.utilities.TestListener"/>
+    </listeners>
+
+    <test name="E-Commerce Functional Tests">
+        <classes>
+            <class name="com.saucedemo.tests.LoginTests"/>
+            <class name="com.saucedemo.tests.ProductsTests"/>
+            <class name="com.saucedemo.tests.CartTests"/>
+            <class name="com.saucedemo.tests.CheckoutTests"/>
+        </classes>
+    </test>
+
+</suite>
